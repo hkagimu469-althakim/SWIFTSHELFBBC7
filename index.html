@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SWIFT SHELF</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo" aria-label="Swiftshelf home">Swiftshelf</div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-toggle" id="cartToggle" aria-label="Open cart">
+      🛒 <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <!-- Hero / Intro -->
+  <section class="hero" aria-label="Intro">
+    <div class="container">
+      <h1>Swiftshelf: Your Favorite Accessories & Apparel</h1>
+      <p>Free shipping on orders over $50</p>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="container">
+    <h2 class="section-title">Products</h2>
+    <div class="product-grid" id="productGrid">
+      <!-- Product 1 -->
+      <article class="product" data-id="1" data-name="Classic Tee" data-price="19.99" data-image="https://picsum.photos/400/400?image=10" data-category="Apparel">
+        <img src="https://picsum.photos/400/400?image=10" alt="Classic Tee" />
+        <h3>Classic Tee</h3>
+        <p class="price">$19.99</p>
+        <button class="btn add-to-cart" data-id="1" data-name="Classic Tee" data-price="19.99" data-image="https://picsum.photos/400/400?image=10">
+          Add to cart
+        </button>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="product" data-id="2" data-name="Sport Cap" data-price="14.99" data-image="https://picsum.photos/400/400?image=20" data-category="Accessories">
+        <img src="https://picsum.photos/400/400?image=20" alt="Sport Cap" />
+        <h3>Sport Cap</h3>
+        <p class="price">$14.99</p>
+        <button class="btn add-to-cart" data-id="2" data-name="Sport Cap" data-price="14.99" data-image="https://picsum.photos/400/400?image=20">
+          Add to cart
+        </button>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="product" data-id="3" data-name="Leather Wallet" data-price="39.99" data-image="https://picsum.photos/400/400?image=30" data-category="Accessories">
+        <img src="https://picsum.photos/400/400?image=30" alt="Leather Wallet" />
+        <h3>Leather Wallet</h3>
+        <p class="price">$39.99</p>
+        <button class="btn add-to-cart" data-id="3" data-name="Leather Wallet" data-price="39.99" data-image="https://picsum.photos/400/400?image=30">
+          Add to cart
+        </button>
+      </article>
+
+      <!-- Product 4 -->
+      <article class="product" data-id="4" data-name="Sneakers" data-price="59.99" data-image="https://picsum.photos/400/400?image=40" data-category="Footwear">
+        <img src="https://picsum.photos/400/400?image=40" alt="Sneakers" />
+        <h3>Sneakers</h3>
+        <p class="price">$59.99</p>
+        <button class="btn add-to-cart" data-id="4" data-name="Sneakers" data-price="59.99" data-image="https://picsum.photos/400/400?image=40">
+          Add to cart
+        </button>
+      </article>
+
+      <!-- Product 5 -->
+      <article class="product" data-id="5" data-name="Hoodie" data-price="49.99" data-image="https://picsum.photos/400/400?image=50" data-category="Apparel">
+        <img src="https://picsum.photos/400/400?image=50" alt="Hoodie" />
+        <h3>Hoodie</h3>
+        <p class="price">$49.99</p>
+        <button class="btn add-to-cart" data-id="5" data-name="Hoodie" data-price="49.99" data-image="https://picsum.photos/400/400?image=50">
+          Add to cart
+        </button>
+      </article>
+
+      <!-- Product 6 -->
+      <article class="product" data-id="6" data-name="Sunglasses" data-price="24.99" data-image="https://picsum.photos/400/400?image=60" data-category="Accessories">
+        <img src="https://picsum.photos/400/400?image=60" alt="Sunglasses" />
+        <h3>Sunglasses</h3>
+        <p class="price">$24.99</p>
+        <button class="btn add-to-cart" data-id="6" data-name="Sunglasses" data-price="24.99" data-image="https://picsum.photos/400/400?image=60">
+          Add to cart
+        </button>
+      </article>
+    </div>
+  </section>
+
+  <!-- About / Contact (optional placeholders) -->
+  <section id="about" class="container" aria-label="About">
+    <h2>About Swiftshelf</h2>
+    <p>We offer quality essentials with fast shipping and easy checkout.</p>
+  </section>
+
+  <section id="contact" class="container" aria-label="Contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@example.com</p>
+  </section>
+
+  <!-- Cart Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Cart">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="closeCart" aria-label="Close cart">✖</button>
+    </div>
+    <ul class="cart-items" id="cartItems"></ul>
+    <div class="cart-footer">
+      <p class="totals">Total: $<span id="cartTotal">0.00</span></p>
+      <button class="btn checkout" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
